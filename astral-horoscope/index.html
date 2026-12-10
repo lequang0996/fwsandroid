@@ -50,7 +50,7 @@
 <div class="box"><strong>In short:</strong> we run no servers and have no user accounts. The birth details you enter are used to calculate your chart <em>on your device</em> and are stored <em>only on your device</em>. We do not collect, sell or share them. The App shows advertising from <strong>Google AdMob</strong>, and Google may collect certain device information for that purpose, subject to your consent choices.</div>
 
 <h2>1. Information you enter</h2>
-<p>To draw a chart you may enter a name or nickname (optional), gender, date and time of birth, and a place of birth (found from your approximate location, see section 2). This information:</p>
+<p>To draw a chart you may enter a name or nickname (optional), gender, date and time of birth, and a place of birth (chosen on Google Maps or entered as coordinates, see section 2). This information:</p>
 <ul>
 <li>is processed locally on your device to calculate charts, readings and compatibility results;</li>
 <li>is stored locally on your device (Android app storage) so that your saved charts are available next time;</li>
@@ -58,10 +58,9 @@
 <li>can be deleted at any time: deleting a single chart on the Charts screen, clearing the App’s storage in Android settings, or uninstalling the App.</li>
 </ul>
 
-<h2>2. Your location (approximate only)</h2>
-<p>The App asks for <strong>approximate location</strong> (Android permission <code>ACCESS_COARSE_LOCATION</code>) only when you tap “Use my current location”. It never asks for precise (GPS) location and never reads your location in the background. Approximate location is enough because it is only used to pick the nearest city and its time zone, which is what a birth chart needs.</p>
-<p>The coordinates are read once and used only on your device. The resulting place (city name, coordinates rounded to the city, time zone) is saved on your device to pre-fill your next charts. It is never sent to us or to anyone else. You can tap “Locate again” to replace it, refuse or revoke the permission in Android settings, or clear the App’s storage to remove it. Without the permission you can still use every other part of the App.</p>
-<p>You can also set the place of birth yourself, without any permission: type or paste coordinates or a Google Maps link, or tap “Pick on Google Maps”, which opens Google Maps (its own app or website, under Google’s privacy policy). If you copy the coordinates of a pin there, the App reads the clipboard once, only when you come back from Google Maps after tapping that button, to fill them in. If you paste a short share link (maps.app.goo.gl), the App asks Google once where that link points (only the link itself is sent) and reads the coordinates from the answer. Coordinates entered this way are rounded to about 100 m, used only on your device and never sent to us or anyone else.</p>
+<h2>2. Place of birth (no location permission)</h2>
+<p>The App does <strong>not</strong> ask for any location permission and never reads your device’s location, in the foreground or in the background. You choose the place of birth yourself.</p>
+<p>To set it, type or paste coordinates or a Google Maps link, or tap “Pick on Google Maps”, which opens Google Maps (its own app or website, under Google’s privacy policy). If you copy the coordinates of a pin there, the App reads the clipboard once, only when you come back from Google Maps after tapping that button, to fill them in. If you paste a short share link (maps.app.goo.gl), the App asks Google once where that link points (only the link itself is sent) and reads the coordinates from the answer. The coordinates are rounded to about 100 m and matched to the nearest bundled city and its time zone on your device. The resulting place is saved on your device to pre-fill your next charts and is never sent to us or anyone else; you can pick another place at any time or clear the App’s storage to remove it.</p>
 
 <h2>3. Advertising (Google AdMob)</h2>
 <p>The App contains ads served by <strong>Google AdMob</strong> through the Google Mobile Ads SDK. To show and measure ads, Google may collect and use information such as your device’s <strong>Advertising ID</strong>, IP address (and the approximate location derived from it), device and operating-system details, app and ad interactions, and diagnostic data. Google may use cookies or similar technologies on your device. We do not receive your personal data from Google.</p>
@@ -87,17 +86,16 @@
 <table>
 <tr><th>Permission</th><th>Why</th></tr>
 <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Ads, consent message, update checks, subscription</td></tr>
-<tr><td><code>ACCESS_COARSE_LOCATION</code> (approximate)</td><td>Only when you tap “Use my current location”: nearest city and time zone</td></tr>
 <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Advertising ID for Google AdMob (see section 3)</td></tr>
 <tr><td><code>com.android.vending.BILLING</code></td><td>Optional “remove ads” subscription through Google Play</td></tr>
 </table>
-<p>Google’s SDKs also add normal (install-time) permissions they need internally: <code>WAKE_LOCK</code> and <code>FOREGROUND_SERVICE</code> (scheduled background work of the Google Mobile Ads SDK) and <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code> (Android Privacy Sandbox ad APIs, which you can turn off in Android settings → Privacy → Ads). The App does not request precise location, contacts, camera, microphone, photos, files or notification permissions.</p>
+<p>Google’s SDKs also add normal (install-time) permissions they need internally: <code>WAKE_LOCK</code> and <code>FOREGROUND_SERVICE</code> (scheduled background work of the Google Mobile Ads SDK) and <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code> (Android Privacy Sandbox ad APIs, which you can turn off in Android settings → Privacy → Ads). The App does not request any location (approximate or precise), contacts, camera, microphone, photos, files or notification permissions.</p>
 
 <h2>9. Summary of data handled</h2>
 <table>
 <tr><th>Data</th><th>Purpose</th><th>Who handles it</th><th>Leaves the device?</th></tr>
 <tr><td>Name, gender, birth date/time/place</td><td>Calculate and save your charts</td><td>You and the App, on your device</td><td>No</td></tr>
-<tr><td>Approximate location (once, on request) and the saved place</td><td>Find your city and time zone</td><td>The App, on your device</td><td>No</td></tr>
+<tr><td>Coordinates you choose and the saved place</td><td>Find the city and time zone of your birthplace</td><td>The App, on your device</td><td>No</td></tr>
 <tr><td>Settings (language, theme, reading speed, ad-free flag)</td><td>Remember your preferences</td><td>The App, on your device</td><td>No</td></tr>
 <tr><td>Advertising ID, IP address, device and ad-interaction data</td><td>Serve, limit and measure ads; fraud prevention</td><td>Google AdMob</td><td>Yes, to Google</td></tr>
 <tr><td>Purchase / subscription status</td><td>Remove ads for subscribers</td><td>Google Play Billing</td><td>Yes, to Google Play</td></tr>
@@ -132,7 +130,7 @@
 <div class="box"><strong>Tóm tắt:</strong> chúng tôi không vận hành máy chủ và không có tài khoản người dùng. Thông tin ngày sinh bạn nhập chỉ được dùng để tính lá số <em>ngay trên thiết bị</em> và <em>chỉ lưu trên thiết bị</em>. Chúng tôi không thu thập, bán hay chia sẻ thông tin đó. Ứng dụng hiển thị quảng cáo của <strong>Google AdMob</strong>, và Google có thể thu thập một số thông tin thiết bị cho mục đích này, tùy theo lựa chọn đồng ý của bạn.</div>
 
 <h2>1. Thông tin bạn nhập</h2>
-<p>Để lập lá số, bạn có thể nhập tên hoặc biệt danh (không bắt buộc), giới tính, ngày giờ sinh và nơi sinh (xác định từ vị trí gần đúng của bạn, xem mục 2). Thông tin này:</p>
+<p>Để lập lá số, bạn có thể nhập tên hoặc biệt danh (không bắt buộc), giới tính, ngày giờ sinh và nơi sinh (chọn trên Google Maps hoặc nhập tọa độ, xem mục 2). Thông tin này:</p>
 <ul>
 <li>được xử lý cục bộ trên thiết bị để tính lá số, luận giải và kết quả xung hợp;</li>
 <li>được lưu cục bộ trên thiết bị (bộ nhớ ứng dụng Android) để lần sau bạn vẫn có các lá số đã lưu;</li>
@@ -140,10 +138,9 @@
 <li>có thể xóa bất cứ lúc nào: xóa từng lá số ở màn hình Lá số, xóa dữ liệu của Ứng dụng trong cài đặt Android, hoặc gỡ cài đặt Ứng dụng.</li>
 </ul>
 
-<h2>2. Vị trí của bạn (chỉ vị trí gần đúng)</h2>
-<p>Ứng dụng chỉ xin quyền <strong>vị trí gần đúng</strong> (quyền Android <code>ACCESS_COARSE_LOCATION</code>) khi bạn chạm “Dùng vị trí hiện tại của tôi”. Ứng dụng không bao giờ xin vị trí chính xác (GPS) và không bao giờ đọc vị trí khi chạy nền. Vị trí gần đúng là đủ vì nó chỉ dùng để chọn thành phố gần nhất và múi giờ của thành phố đó, là những gì lá số cần.</p>
-<p>Tọa độ được đọc một lần và chỉ dùng trên thiết bị. Địa điểm tìm được (tên thành phố, tọa độ làm tròn theo thành phố, múi giờ) được lưu trên thiết bị để điền sẵn cho các lá số sau. Thông tin này không bao giờ được gửi cho chúng tôi hay bất kỳ ai. Bạn có thể chạm “Định vị lại” để thay, từ chối hoặc thu hồi quyền trong cài đặt Android, hoặc xóa dữ liệu của Ứng dụng để xóa nó. Không cấp quyền thì bạn vẫn dùng được mọi phần khác của Ứng dụng.</p>
-<p>Bạn cũng có thể tự đặt nơi sinh mà không cần cấp quyền nào: gõ hoặc dán tọa độ hay link Google Maps, hoặc chạm “Chọn trên Google Maps” để mở Google Maps (ứng dụng hoặc trang web của Google, theo chính sách quyền riêng tư của Google). Nếu bạn sao chép tọa độ của một ghim ở đó, Ứng dụng đọc bộ nhớ tạm (clipboard) một lần, chỉ khi bạn quay lại từ Google Maps sau khi chạm nút đó, để điền tọa độ. Nếu bạn dán link chia sẻ rút gọn (maps.app.goo.gl), Ứng dụng hỏi Google một lần xem link đó trỏ tới đâu (chỉ gửi chính link đó) rồi đọc tọa độ từ câu trả lời. Tọa độ nhập theo cách này được làm tròn khoảng 100 m, chỉ dùng trên thiết bị và không bao giờ được gửi cho chúng tôi hay bất kỳ ai.</p>
+<h2>2. Nơi sinh (không cần quyền vị trí)</h2>
+<p>Ứng dụng <strong>không</strong> xin bất kỳ quyền vị trí nào và không bao giờ đọc vị trí của thiết bị, dù đang mở hay chạy nền. Bạn tự chọn nơi sinh.</p>
+<p>Để đặt nơi sinh, hãy gõ hoặc dán tọa độ hay link Google Maps, hoặc chạm “Chọn trên Google Maps” để mở Google Maps (ứng dụng hoặc trang web của Google, theo chính sách quyền riêng tư của Google). Nếu bạn sao chép tọa độ của một ghim ở đó, Ứng dụng đọc bộ nhớ tạm (clipboard) một lần, chỉ khi bạn quay lại từ Google Maps sau khi chạm nút đó, để điền tọa độ. Nếu bạn dán link chia sẻ rút gọn (maps.app.goo.gl), Ứng dụng hỏi Google một lần xem link đó trỏ tới đâu (chỉ gửi chính link đó) rồi đọc tọa độ từ câu trả lời. Tọa độ được làm tròn khoảng 100 m và đối chiếu với thành phố gần nhất có sẵn trong Ứng dụng cùng múi giờ của nó, ngay trên thiết bị. Địa điểm này được lưu trên thiết bị để điền sẵn cho các lá số sau và không bao giờ được gửi cho chúng tôi hay bất kỳ ai; bạn có thể chọn nơi khác bất cứ lúc nào hoặc xóa dữ liệu của Ứng dụng để xóa nó.</p>
 
 <h2>3. Quảng cáo (Google AdMob)</h2>
 <p>Ứng dụng có quảng cáo do <strong>Google AdMob</strong> cung cấp thông qua Google Mobile Ads SDK. Để hiển thị và đo lường quảng cáo, Google có thể thu thập và sử dụng các thông tin như <strong>ID quảng cáo</strong> của thiết bị, địa chỉ IP (và vị trí gần đúng suy ra từ đó), thông tin thiết bị và hệ điều hành, tương tác với ứng dụng và quảng cáo, cùng dữ liệu chẩn đoán. Google có thể dùng cookie hoặc công nghệ tương tự trên thiết bị. Chúng tôi không nhận dữ liệu cá nhân của bạn từ Google.</p>
@@ -169,17 +166,16 @@
 <table>
 <tr><th>Quyền</th><th>Lý do</th></tr>
 <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Quảng cáo, thông báo đồng ý, kiểm tra cập nhật, gói đăng ký</td></tr>
-<tr><td><code>ACCESS_COARSE_LOCATION</code> (gần đúng)</td><td>Chỉ khi bạn chạm “Dùng vị trí hiện tại của tôi”: thành phố gần nhất và múi giờ</td></tr>
 <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>ID quảng cáo cho Google AdMob (xem mục 3)</td></tr>
 <tr><td><code>com.android.vending.BILLING</code></td><td>Gói “bỏ quảng cáo” tùy chọn qua Google Play</td></tr>
 </table>
-<p>Các SDK của Google còn tự thêm một số quyền thông thường (cấp khi cài) mà chúng cần: <code>WAKE_LOCK</code> và <code>FOREGROUND_SERVICE</code> (tác vụ nền theo lịch của Google Mobile Ads SDK) và <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code> (API quảng cáo Privacy Sandbox của Android, bạn có thể tắt trong cài đặt Android → Quyền riêng tư → Quảng cáo). Ứng dụng không xin quyền vị trí chính xác, danh bạ, máy ảnh, micro, ảnh, tệp hay thông báo.</p>
+<p>Các SDK của Google còn tự thêm một số quyền thông thường (cấp khi cài) mà chúng cần: <code>WAKE_LOCK</code> và <code>FOREGROUND_SERVICE</code> (tác vụ nền theo lịch của Google Mobile Ads SDK) và <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code> (API quảng cáo Privacy Sandbox của Android, bạn có thể tắt trong cài đặt Android → Quyền riêng tư → Quảng cáo). Ứng dụng không xin quyền vị trí (gần đúng hay chính xác), danh bạ, máy ảnh, micro, ảnh, tệp hay thông báo.</p>
 
 <h2>9. Tóm tắt dữ liệu được xử lý</h2>
 <table>
 <tr><th>Dữ liệu</th><th>Mục đích</th><th>Ai xử lý</th><th>Rời khỏi thiết bị?</th></tr>
 <tr><td>Tên, giới tính, ngày giờ và nơi sinh</td><td>Tính và lưu lá số của bạn</td><td>Bạn và Ứng dụng, trên thiết bị</td><td>Không</td></tr>
-<tr><td>Vị trí gần đúng (một lần, khi bạn yêu cầu) và địa điểm đã lưu</td><td>Tìm thành phố và múi giờ</td><td>Ứng dụng, trên thiết bị</td><td>Không</td></tr>
+<tr><td>Tọa độ bạn chọn và địa điểm đã lưu</td><td>Tìm thành phố và múi giờ của nơi sinh</td><td>Ứng dụng, trên thiết bị</td><td>Không</td></tr>
 <tr><td>Cài đặt (ngôn ngữ, giao diện, tốc độ đọc, trạng thái không quảng cáo)</td><td>Ghi nhớ tùy chọn của bạn</td><td>Ứng dụng, trên thiết bị</td><td>Không</td></tr>
 <tr><td>ID quảng cáo, địa chỉ IP, dữ liệu thiết bị và tương tác quảng cáo</td><td>Hiển thị, giới hạn và đo lường quảng cáo; chống gian lận</td><td>Google AdMob</td><td>Có, tới Google</td></tr>
 <tr><td>Trạng thái mua / gói đăng ký</td><td>Bỏ quảng cáo cho người đăng ký</td><td>Google Play Billing</td><td>Có, tới Google Play</td></tr>
