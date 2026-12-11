@@ -43,7 +43,7 @@
 <!-- ============================ ENGLISH ============================ -->
 <section class="lang" id="en" lang="en">
   <h2>Privacy Policy</h2>
-  <div class="meta">Effective date: 10 November 2026 · App: SmartTrace (com.fws.smarttrace) · Developer: FWs · Contact: <a href="mailto:17eathday@gmail.com">17eathday@gmail.com</a></div>
+  <div class="meta">Effective date: 11 December 2026 · App: SmartTrace (com.fws.smarttrace) · Developer: FWs · Contact: <a href="mailto:17eathday@gmail.com">17eathday@gmail.com</a></div>
 
   <p>SmartTrace (“the app”) helps you read product labels and barcodes and check whether the label is consistent. This policy explains what information the app handles, what leaves your device, and the choices you have. FWs (“we”, “us”) do not run any server for this app and do not require an account.</p>
 
@@ -74,6 +74,9 @@
   <h3>5. Google Play services</h3>
   <p>The app uses Google Play’s In-App Updates to download new versions, and Google Play services downloads the on-device text and barcode recognition models (Google ML Kit) once. Your photos are not sent for this; recognition runs on your device. This is handled by Google Play on your device under Google’s policies.</p>
 
+  <h3>5a. This policy inside the app</h3>
+  <p><em>Settings → Privacy policy</em> shows this policy inside the app, not in a browser. The app downloads this page over an encrypted HTTPS connection (a plain page request without cookies; nothing about you is sent, although, as with any web request, the page host GitHub Pages sees your IP address). Unencrypted HTTP is refused. The last downloaded copy is stored on your phone encrypted with AES-256-GCM, using a key held in the Android Keystore, and is excluded from backups, so the policy can also be read offline.</p>
+
   <h3>6. Summary table</h3>
   <table>
     <tr><th>Data</th><th>Purpose</th><th>Leaves the device?</th></tr>
@@ -91,7 +94,7 @@
   <p>The app is not directed to children under 13 (or under 16 in the EEA) and we do not knowingly collect their personal data. Ads are not intended to be child-directed.</p>
 
   <h3>9. Security</h3>
-  <p>Data in transit to the services above uses HTTPS. Local data is kept in the app’s private storage and API keys are encrypted with the Android Keystore. No method is perfectly secure.</p>
+  <p>Every network connection the app makes is encrypted in transit (HTTPS/TLS); unencrypted HTTP is refused. Local data is kept in the app’s private storage; API keys and the offline copy of this policy are encrypted with a key held in the Android Keystore. No method is perfectly secure.</p>
 
   <h3>10. Important limitation</h3>
   <p>Results are for reference only. A photo cannot prove that a product is genuine. Do not rely on the app alone for health, safety, legal or purchasing decisions; confirm with the manufacturer or an authorized seller.</p>
@@ -117,11 +120,11 @@
 <!-- ============================ TIẾNG VIỆT ============================ -->
 <section class="lang" id="vi" lang="vi">
   <h2>Chính sách quyền riêng tư</h2>
-  <div class="meta">Có hiệu lực từ: 10/11/2026 · Ứng dụng: SmartTrace (com.fws.smarttrace) · Nhà phát triển: FWs · Liên hệ: <a href="mailto:17eathday@gmail.com">17eathday@gmail.com</a></div>
+  <div class="meta">Có hiệu lực từ: 11/12/2026 · Ứng dụng: SmartTrace (com.fws.smarttrace) · Nhà phát triển: FWs · Liên hệ: <a href="mailto:17eathday@gmail.com">17eathday@gmail.com</a></div>
 
   <p>SmartTrace (“ứng dụng”) giúp bạn đọc nhãn sản phẩm, mã vạch và kiểm tra tính nhất quán của nhãn. Chính sách này giải thích ứng dụng xử lý thông tin nào, thông tin nào rời khỏi thiết bị và bạn có những lựa chọn gì. FWs (“chúng tôi”) không vận hành máy chủ nào cho ứng dụng này và không yêu cầu tài khoản.</p>
 
-  <div class="note"><strong>Tóm tắt:</strong> ảnh và lịch sử quét nằm trên điện thoại của bạn. Dữ liệu chỉ rời khỏi máy khi bạn (1) dùng chế độ Gemini tùy chọn bằng khóa API của chính bạn, (2) để bật “Đối chiếu mã vạch trực tuyến”, hoặc (3) xem quảng cáo do Google AdMob cung cấp.</div>
+  <div class="note"><strong>Tóm tắt:</strong> ảnh và lịch sử quét nằm trên điện thoại của bạn. Dữ liệu chỉ rời khỏi máy khi bạn (1) dùng chế độ Gemini tùy chọn bằng khóa API của chính bạn, (2) bấm “Tra cứu trên GS1” (mở gs1.org trong trình duyệt), hoặc (3) xem quảng cáo do Google AdMob cung cấp.</div>
 
   <h3>1. Thông tin xử lý ngay trên thiết bị</h3>
   <ul>
@@ -146,7 +149,10 @@
 
 
   <h3>5. Dịch vụ Google Play</h3>
-  <p>Ứng dụng dùng tính năng Cập nhật trong ứng dụng của Google Play để tải bản mới. Việc này do Google Play trên thiết bị của bạn thực hiện theo chính sách của Google.</p>
+  <p>Ứng dụng dùng tính năng Cập nhật trong ứng dụng của Google Play để tải bản mới. Dịch vụ Google Play cũng tải một lần các mô hình nhận dạng chữ và mã vạch chạy trên thiết bị (Google ML Kit). Ảnh của bạn không được gửi đi cho việc này; việc nhận dạng diễn ra trên thiết bị. Việc này do Google Play trên thiết bị của bạn thực hiện theo chính sách của Google.</p>
+
+  <h3>5a. Chính sách này trong ứng dụng</h3>
+  <p><em>Cài đặt → Chính sách quyền riêng tư</em> hiển thị chính sách ngay trong ứng dụng, không mở trình duyệt. Ứng dụng tải trang này qua kết nối HTTPS được mã hóa (chỉ là một yêu cầu tải trang thông thường, không kèm cookie, không gửi thông tin gì về bạn; tuy vậy, như mọi yêu cầu web, máy chủ GitHub Pages thấy địa chỉ IP của bạn). Kết nối HTTP không mã hóa bị từ chối. Bản tải gần nhất được lưu trên điện thoại, mã hóa bằng AES-256-GCM với khóa lưu trong Android Keystore và không nằm trong bản sao lưu, nên vẫn đọc được khi không có mạng.</p>
 
   <h3>6. Bảng tóm tắt</h3>
   <table>
@@ -165,7 +171,7 @@
   <p>Ứng dụng không hướng tới trẻ em dưới 13 tuổi (dưới 16 tuổi tại EEA) và chúng tôi không cố ý thu thập dữ liệu cá nhân của các em. Quảng cáo không nhắm tới trẻ em.</p>
 
   <h3>9. Bảo mật</h3>
-  <p>Dữ liệu gửi tới các dịch vụ nêu trên dùng HTTPS. Dữ liệu cục bộ nằm trong bộ nhớ riêng của ứng dụng và khóa API được mã hóa bằng Android Keystore. Không phương pháp nào an toàn tuyệt đối.</p>
+  <p>Mọi kết nối mạng của ứng dụng đều được mã hóa khi truyền (HTTPS/TLS); kết nối HTTP không mã hóa bị từ chối. Dữ liệu cục bộ nằm trong bộ nhớ riêng của ứng dụng; khóa API và bản lưu offline của chính sách này được mã hóa bằng khóa lưu trong Android Keystore. Không phương pháp nào an toàn tuyệt đối.</p>
 
   <h3>10. Giới hạn quan trọng</h3>
   <p>Kết quả chỉ mang tính tham khảo. Một bức ảnh không thể chứng minh sản phẩm là hàng thật. Đừng chỉ dựa vào ứng dụng để quyết định về sức khỏe, an toàn, pháp lý hay mua bán; hãy xác nhận với nhà sản xuất hoặc đại lý ủy quyền.</p>
