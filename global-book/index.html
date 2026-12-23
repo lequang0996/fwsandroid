@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy – Global Book: Read All In One</title>
+<title>Privacy Policy – Global Books: Read All In One</title>
 <style>
   :root { --ink:#221B3A; --muted:#6B6390; --gold:#C98F3E; --bg:#FBF8F3; --card:#fff; --line:#ECE5F6; }
   @media (prefers-color-scheme: dark) { :root { --ink:#EDE7FF; --muted:#A79FCB; --bg:#0F0C1F; --card:#1A1533; --line:#2C2552; } }
@@ -24,35 +24,37 @@
 
 <section id="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Global Book: Read All In One (com.fws.globalbook) · Developer: <b>FWs</b> · Contact: <a href="mailto:17eathday@gmail.com">17eathday@gmail.com</a><br>Effective date: December 11, 2026</p>
+<p class="meta">Global Books: Read All In One (com.fws.globalbook) · Developer: <b>FWs</b> · Contact: <a href="mailto:17eathday@gmail.com">17eathday@gmail.com</a><br>Effective date: December 23, 2026</p>
 
 <div class="card">In short: your books, reading progress, edited chapters, personal dictionaries and translations stay on your device and are never uploaded to our servers. We do not run user accounts and do not sell personal data. Ads are served by Google AdMob, and EU/EEA/UK/Swiss users are asked for consent first through Google's User Messaging Platform (UMP).</div>
 
 <h2>1. Data stored only on your device</h2>
 <ul>
-  <li>Imported EPUB/TXT files, chapters, reading position, bookmarks and settings.</li>
+  <li>Imported EPUB/TXT files, imported comics (PDF, CBZ, CBR, images), chapters, reading position, listening and reading statistics, and settings.</li>
   <li>Per-story name dictionaries (Vietnamese names and pinyin produced by on-device name recognition).</li>
   <li>Translations into languages other than Vietnamese.</li>
-  <li>The convert dictionaries and the name-recognition model downloaded on first launch.</li>
+  <li>The convert dictionaries and the on-device AI models (name recognition, editing, voices) downloaded by the app.</li>
+  <li>Web addresses you save in the in-app browser, and the cookies of the sites you open there.</li>
 </ul>
-<p>This data is not uploaded to us. It is deleted when you delete a book, clear the app's data or uninstall the app. Android cloud backup is turned off for this data.</p>
+<p>This data is not uploaded to us. It is deleted when you delete a book, clear the app's data or uninstall the app. If Android backup is on, Android keeps one small backup file of the app (at most 20 MB) in your own Google account, end-to-end encrypted, so that your library can be restored after reinstalling. We cannot read it. You can turn it off in Android Settings → Google → Backup.</p>
 
 <h2>2. Data sent to services</h2>
 <table>
 <tr><th>Service</th><th>What is sent</th><th>Why</th></tr>
 <tr><td>Google AdMob (Google LLC)</td><td>Advertising ID, IP address, device and app information, ad interactions</td><td>Showing banner, app open, interstitial and rewarded ads; measurement; fraud prevention</td></tr>
 <tr><td>Google User Messaging Platform</td><td>Consent choices, device information</td><td>Asking for and storing ad consent (GDPR / UK GDPR / Swiss law, and US state privacy laws where applicable)</td></tr>
-<tr><td>Google Play Billing &amp; In-App Updates</td><td>Purchase tokens and subscription status, app version</td><td>Premium Plus / Premium Pro subscriptions; offering updates</td></tr>
-<tr><td>Google Gemini API</td><td>Text of the chapter being edited or translated</td><td>AI editing and translation features. Requests go directly from your device to Google using the Gemini API keys you enter in Settings; only chapter text is sent, never personal data. Your keys are stored only on your device.</td></tr>
-<tr><td>FWs resource server (Google Apps Script)</td><td>Requests for the convert dictionaries, name-recognition model and clean-up settings; short replacement phrases found while editing (a Chinese term and its Vietnamese meaning)</td><td>Downloading app resources and improving the shared clean-up rules. No chapter text, story list or user identifiers are sent. Stories and edited chapters are never uploaded.</td></tr>
-<tr><td>Feedback and content reports (only when you send them, via Google Apps Script to the developer's email)</td><td>Your message, the contact email if you enter one, images you attach; for a content report also the story and chapter name, the reason and the text you selected; a random app install ID, app version, plan, language and device/browser information</td><td>Replying to you, fixing problems and reviewing reported AI content. Limited to 5 messages per hour per device.</td></tr>
-<tr><td>Online story sources you open (for example sto9)</td><td>Normal web requests (IP address, user agent)</td><td>Loading the table of contents and chapters you choose to read</td></tr>
+<tr><td>Google Play Billing &amp; In-App Updates</td><td>Purchase tokens and subscription status, app version</td><td>Premium Plus / Premium Pro subscriptions and the one-time Premium Ultimate purchase; offering updates</td></tr>
+<tr><td>Google Gemini API</td><td>Text of the chapter being translated, story titles, descriptions and search words shown in your language; in Manga TTS, images of the comic pages you choose to have read by Gemini</td><td>AI editing, translation and comic page reading. Requests go directly from your device to Google using the Gemini API keys you enter in Settings; only that chapter text or those page images are sent, never personal data. Vietnamese comics are read on your device and their pages are not sent. Your keys are stored only on your device.</td></tr>
+<tr><td>App resources (GitHub, jsDelivr, Hugging Face; Google Apps Script and Google Drive as a fallback)</td><td>Normal download requests (IP address, user agent)</td><td>Downloading the dictionaries, AI models, voices and clean-up settings. No chapter text, story list or user identifiers are sent. Stories and edited chapters are never uploaded.</td></tr>
+<tr><td>Google ML Kit (text recognition in Manga TTS)</td><td>Device and app information, per-installation identifiers, performance and error data. Images and recognised text stay on your device.</td><td>Diagnostics and usage analytics by Google</td></tr>
+<tr><td>Feedback and content reports (only when you send them, via Google Apps Script to the developer's email)</td><td>Your message, the contact email if you enter one, images you attach; for a content report also the story and chapter name, the reason and the text you selected; a random app install ID, app version, plan, language, Android version and device model</td><td>Replying to you, fixing problems and reviewing reported AI content. Limited to 5 messages per hour per device.</td></tr>
+<tr><td>Story websites and pages you open (online reading, in-app browser)</td><td>Normal web requests (IP address, user agent), and whatever you type on those pages yourself</td><td>Loading what you choose to read. Those sites have their own privacy policies.</td></tr>
 </table>
 
 <h2>3. Advertising</h2>
-<p>The free version shows four Google AdMob formats: <b>banner ads</b>, <b>app open ads</b>, <b>interstitial ads</b> (every 50 chapter changes, or after an hour of listening) and <b>rewarded ads</b>. Rewarded ads are optional: watching one gives 5 diamonds (up to 10 per day). Diamonds have no cash value and cannot be exchanged or withdrawn.</p>
+<p>The free version shows four Google AdMob formats: <b>banner ads</b>, <b>app open ads</b>, <b>interstitial ads</b> (every 50 chapter changes, after an hour of listening, or after a comic chapter in Manga TTS) and <b>rewarded ads</b>. Rewarded ads are optional: watching one gives 5 diamonds (up to 10 per day). Diamonds have no cash value and cannot be exchanged or withdrawn.</p>
 <p>If you are in the EEA, the UK or Switzerland, a consent form from Google's UMP is shown before any ad is requested. You can change your choice at any time in <i>Settings → Privacy options</i>. Without consent, Google may serve limited, non-personalised ads. To reset or delete your Advertising ID, open Android <i>Settings → Privacy → Ads</i>. Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
-<p>Premium Plus and Premium Pro subscribers see no ads.</p>
+<p>Premium Plus, Premium Pro and Premium Ultimate users see no ads.</p>
 
 <h2>4. Subscriptions</h2>
 <p>Payments are handled by Google Play. We never see your card or payment details. Manage or cancel a subscription in Google Play → Payments &amp; subscriptions.</p>
@@ -63,6 +65,7 @@
   <li><b>Advertising ID</b> (com.google.android.gms.permission.AD_ID): used by AdMob.</li>
   <li><b>Wake lock</b>: keeps the screen on while you read or listen.</li>
   <li><b>Foreground service (media playback) and notifications</b>: keep text-to-speech playing when the screen is off or you switch apps, with play/pause controls in a notification. No data is collected by this feature.</li>
+  <li><b>Foreground service (data sync)</b>: keeps downloads, on-device editing and file conversion you started running in the background, with a notification.</li>
 </ul>
 <p>The app does not request storage, location, contacts, camera or microphone permissions. Files are opened only through the system file picker when you choose them.</p>
 
@@ -84,39 +87,41 @@
 
 <section id="vi">
 <h1>Chính sách quyền riêng tư</h1>
-<p class="meta">Global Book: Read All In One (com.fws.globalbook) · Nhà phát triển: <b>FWs</b> · Liên hệ: <a href="mailto:17eathday@gmail.com">17eathday@gmail.com</a><br>Ngày hiệu lực: 11/12/2026</p>
+<p class="meta">Global Books: Read All In One (com.fws.globalbook) · Nhà phát triển: <b>FWs</b> · Liên hệ: <a href="mailto:17eathday@gmail.com">17eathday@gmail.com</a><br>Ngày hiệu lực: 23/12/2026</p>
 
 <div class="card">Tóm tắt: sách, tiến độ đọc, bản biên tập, từ điển tên riêng và bản dịch của bạn chỉ lưu trên thiết bị, không bao giờ tải lên máy chủ của chúng tôi. Chúng tôi không có tài khoản người dùng và không bán dữ liệu cá nhân. Quảng cáo do Google AdMob cung cấp; người dùng EU/EEA/Anh/Thụy Sĩ được hỏi ý kiến trước qua Nền tảng nhắn tin người dùng (UMP) của Google.</div>
 
 <h2>1. Dữ liệu chỉ lưu trên thiết bị</h2>
 <ul>
-  <li>File EPUB/TXT đã nhập, các chương, vị trí đọc và cài đặt.</li>
+  <li>File EPUB/TXT và truyện tranh (PDF, CBZ, CBR, ảnh) đã nhập, các chương, vị trí đọc, thống kê thời gian đọc / nghe và cài đặt.</li>
   <li>Từ điển tên riêng của từng truyện (tên Việt + pinyin do nhận diện tên trên máy tạo ra).</li>
   <li>Bản dịch sang các ngôn ngữ khác tiếng Việt.</li>
-  <li>Từ điển convert và mô hình nhận diện tên được tải về ở lần mở đầu tiên.</li>
+  <li>Từ điển convert và các mô hình AI chạy trên máy (nhận diện tên, biên tập, giọng đọc) do ứng dụng tải về.</li>
+  <li>Các trang web bạn lưu trong trình duyệt của ứng dụng và cookie của những trang bạn mở ở đó.</li>
 </ul>
-<p>Những dữ liệu này không được gửi cho chúng tôi và sẽ bị xoá khi bạn xoá truyện, xoá dữ liệu ứng dụng hoặc gỡ ứng dụng. Sao lưu đám mây của Android bị tắt cho dữ liệu này.</p>
+<p>Những dữ liệu này không được gửi cho chúng tôi và sẽ bị xoá khi bạn xoá truyện, xoá dữ liệu ứng dụng hoặc gỡ ứng dụng. Nếu máy bật sao lưu, Android giữ một file sao lưu nhỏ của ứng dụng (tối đa 20 MB) trong chính tài khoản Google của bạn, mã hoá đầu cuối, để khôi phục thư viện khi cài lại. Chúng tôi không đọc được file này. Bạn có thể tắt trong Cài đặt Android → Google → Sao lưu.</p>
 
 <h2>2. Dữ liệu gửi tới các dịch vụ</h2>
 <ul>
   <li><b>Google AdMob</b>: mã nhận dạng quảng cáo, địa chỉ IP, thông tin thiết bị/ứng dụng, tương tác quảng cáo; dùng để hiển thị quảng cáo biểu ngữ, mở ứng dụng và tặng thưởng, đo lường, chống gian lận.</li>
   <li><b>Google UMP</b>: lựa chọn đồng ý của bạn, dùng để xin và lưu sự đồng ý quảng cáo.</li>
   <li><b>Google Play Billing và In-App Update</b>: trạng thái gói đăng ký, phiên bản ứng dụng.</li>
-  <li><b>Google Gemini API</b>: nội dung chương đang biên tập hoặc dịch, không kèm dữ liệu cá nhân. Yêu cầu đi thẳng từ máy bạn tới Google bằng API key bạn nhập trong Cài đặt; key chỉ lưu trên máy bạn.</li>
-  <li><b>Máy chủ tài nguyên của FWs</b> (Google Apps Script): yêu cầu tải từ điển convert, mô hình nhận diện tên và cấu hình dọn rác; các cụm thay thế ngắn tìm được khi biên tập (một từ tiếng Trung và nghĩa tiếng Việt) để cải thiện quy tắc dọn rác chung. Không gửi nội dung chương, danh sách truyện hay thông tin định danh. Truyện và bản biên tập không bao giờ được tải lên.</li>
-  <li><b>Góp ý và báo cáo nội dung</b> (chỉ khi bạn gửi, qua Google Apps Script tới email nhà phát triển): nội dung góp ý, email liên hệ nếu bạn nhập, ảnh bạn đính kèm; với báo cáo nội dung thêm tên truyện, tên chương, lý do và đoạn bạn bôi đen; mã cài đặt ngẫu nhiên của ứng dụng, phiên bản, gói, ngôn ngữ và thông tin thiết bị/trình duyệt; dùng để trả lời, sửa lỗi và xem xét nội dung AI bị báo cáo. Tối đa 5 lần/giờ mỗi máy.</li>
-  <li><b>Nguồn truyện online bạn mở</b> (ví dụ sto9): các yêu cầu web thông thường.</li>
+  <li><b>Google Gemini API</b>: nội dung chương đang dịch, tên truyện, giới thiệu và từ khoá tìm kiếm hiển thị bằng ngôn ngữ của bạn; trong Manga TTS là ảnh các trang truyện tranh bạn chọn cho Gemini nhận diện. Không kèm dữ liệu cá nhân. Truyện tranh tiếng Việt được nhận diện ngay trên máy, ảnh trang không gửi đi. Yêu cầu đi thẳng từ máy bạn tới Google bằng API key bạn nhập trong Cài đặt; key chỉ lưu trên máy bạn.</li>
+  <li><b>Tài nguyên của ứng dụng</b> (GitHub, jsDelivr, Hugging Face; dự phòng: Google Apps Script và Google Drive): các yêu cầu tải thông thường (địa chỉ IP, tên trình duyệt) để tải từ điển, mô hình AI, giọng đọc và cấu hình dọn rác. Không gửi nội dung chương, danh sách truyện hay thông tin định danh. Truyện và bản biên tập không bao giờ được tải lên.</li>
+  <li><b>Google ML Kit</b> (nhận diện chữ trong Manga TTS): thông tin thiết bị và ứng dụng, mã theo từng lần cài, số liệu hiệu năng và lỗi, để Google chẩn đoán. Ảnh và chữ nhận được ở lại trên máy bạn.</li>
+  <li><b>Góp ý và báo cáo nội dung</b> (chỉ khi bạn gửi, qua Google Apps Script tới email nhà phát triển): nội dung góp ý, email liên hệ nếu bạn nhập, ảnh bạn đính kèm; với báo cáo nội dung thêm tên truyện, tên chương, lý do và đoạn bạn bôi đen; mã cài đặt ngẫu nhiên của ứng dụng, phiên bản, gói, ngôn ngữ, phiên bản Android và tên máy; dùng để trả lời, sửa lỗi và xem xét nội dung AI bị báo cáo. Tối đa 5 lần/giờ mỗi máy.</li>
+  <li><b>Trang truyện và trang web bạn mở</b> (đọc online, trình duyệt trong ứng dụng): các yêu cầu web thông thường và những gì bạn tự nhập trên trang đó. Các trang này có chính sách riêng.</li>
 </ul>
 
 <h2>3. Quảng cáo</h2>
-<p>Bản miễn phí có 4 loại quảng cáo Google AdMob: <b>biểu ngữ</b>, <b>mở ứng dụng</b>, <b>xen kẽ</b> (mỗi 50 lần chuyển chương hoặc sau 1 giờ nghe) và <b>tặng thưởng</b>. Quảng cáo tặng thưởng là tùy chọn: mỗi lần xem nhận 5 kim cương (tối đa 10 lần/ngày). Kim cương không có giá trị quy đổi tiền.</p>
-<p>Tại EEA, Anh và Thụy Sĩ, biểu mẫu đồng ý UMP của Google được hiển thị trước khi yêu cầu quảng cáo. Bạn có thể thay đổi lựa chọn trong <i>Cài đặt → Tuỳ chọn quyền riêng tư</i>. Đặt lại/xoá mã quảng cáo trong <i>Cài đặt Android → Quyền riêng tư → Quảng cáo</i>. Người dùng Premium Plus/Pro không thấy quảng cáo.</p>
+<p>Bản miễn phí có 4 loại quảng cáo Google AdMob: <b>biểu ngữ</b>, <b>mở ứng dụng</b>, <b>xen kẽ</b> (mỗi 50 lần chuyển chương, sau 1 giờ nghe, hoặc sau mỗi chương truyện tranh trong Manga TTS) và <b>tặng thưởng</b>. Quảng cáo tặng thưởng là tùy chọn: mỗi lần xem nhận 5 kim cương (tối đa 10 lần/ngày). Kim cương không có giá trị quy đổi tiền.</p>
+<p>Tại EEA, Anh và Thụy Sĩ, biểu mẫu đồng ý UMP của Google được hiển thị trước khi yêu cầu quảng cáo. Bạn có thể thay đổi lựa chọn trong <i>Cài đặt → Tuỳ chọn quyền riêng tư</i>. Đặt lại/xoá mã quảng cáo trong <i>Cài đặt Android → Quyền riêng tư → Quảng cáo</i>. Người dùng Premium Plus / Pro / Ultimate không thấy quảng cáo.</p>
 
 <h2>4. Gói đăng ký</h2>
 <p>Thanh toán do Google Play xử lý; chúng tôi không thấy thông tin thẻ. Huỷ gói trong Google Play → Thanh toán và gói đăng ký.</p>
 
 <h2>5. Quyền truy cập</h2>
-<p>Internet/trạng thái mạng, mã quảng cáo (AD_ID) cho AdMob, giữ màn hình sáng khi đọc, dịch vụ nền phát âm thanh + thông báo để nghe truyện khi tắt màn hình (không thu thập dữ liệu). Ứng dụng không xin quyền bộ nhớ, vị trí, danh bạ, camera hay micro; file chỉ được mở qua trình chọn file của hệ thống.</p>
+<p>Internet/trạng thái mạng, mã quảng cáo (AD_ID) cho AdMob, giữ màn hình sáng khi đọc, dịch vụ nền phát âm thanh + thông báo để nghe truyện khi tắt màn hình (không thu thập dữ liệu), dịch vụ nền đồng bộ dữ liệu để tiếp tục tải truyện, biên tập trên máy và chuyển đổi file mà bạn đã bấm. Ứng dụng không xin quyền bộ nhớ, vị trí, danh bạ, camera hay micro; file chỉ được mở qua trình chọn file của hệ thống.</p>
 
 <h2>6. Nội dung do AI tạo</h2>
 <p>Văn bản biên tập/dịch do AI tạo và có thể sai sót. Nếu thấy nội dung AI xúc phạm hoặc không phù hợp, bấm <i>Báo cáo nội dung</i> ở cuối chương (hoặc bôi đen đoạn đó rồi bấm <i>Báo cáo</i>) trong tab Biên tập hoặc bản dịch; báo cáo được gửi đến nhà phát triển để xem xét.</p>
